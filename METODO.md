@@ -52,7 +52,8 @@ Cómo usarlo:  ...
 
 ## 4. Reglas técnicas de los juegos
 
-- Un solo archivo `index.html` que funcione sin internet y en cualquier navegador, también en laptops sencillas.
+- Un archivo `index.html` por juego, que funcione en cualquier navegador, también en laptops sencillas.
+- La voz y la música son comunes a todos los juegos y están en `voz/` y `musica/`. Siempre se pueden apagar.
 - Botones grandes, letra clara y uso con mouse o pantalla táctil.
 - Sin publicidad, sin registro y sin recoger datos de los niños.
 - Usan los colores y el logo de la [marca](marca/).
